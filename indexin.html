@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BankSafe Online</title>
+  <link rel="stylesheet" href="estilos.css"><!-- keep or rename to styles.css -->
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">BankSafe Online</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#threats">Threats</a></li>
+        <li><a href="#tips">Tips</a></li>
+        <li><a href="#resources">Resources</a></li>
+        <li><a href="#interactive">Interactive</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="index.html">Version in Spanish</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="hero">
+    <h1 >Welcome to <span>BankSafe Online</span></h1>
+    <p >"Protect your money, secure your future."</p>
+    <p >
+      Online banking makes life easier, but it also carries risks.
+      Our campaign will teach you how to stay safe.
+    </p>
+    <a class="btn" href="#about" >Learn More</a>
+  </section>
+
+  <!-- About the Campaign -->
+  <section id="about" class="content">
+    <h2>About the Campaign</h2>
+    <p>
+      Every day, thousands of people fall victim to banking fraud.
+      Our goal is to educate users for safe online banking.
+    </p>
+    <ul>
+      <li>Cybersecurity awareness</li>
+      <li>Protection for banking customers</li>
+    </ul>
+  </section>
+
+  <!-- Common Threats -->
+  <section id="threats" class="content grid">
+    <h2>Common Threats</h2>
+    <div id="amenaza">
+      <article>
+        <h3>Phishing Attacks</h3>
+        <p>Fake emails that imitate your bank.</p>
+      </article>
+      <article>
+        <h3>Malware and Ransomware</h3>
+        <p>Malicious software that steals data or locks files.</p>
+      </article>
+      <article>
+        <h3>Social Engineering</h3>
+        <p>Fake calls asking for passwords or PINs.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Security Tips -->
+  <section id="tips" class="content">
+    <h2>Security Tips</h2>
+    <ul class="checklist">
+      <li>Use strong passwords of at least 12 characters.</li>
+      <li>Do not use public Wi-Fi to access your bank.</li>
+      <li>Enable two-factor authentication (2FA).</li>
+      <li>Check your account regularly.</li>
+    </ul>
+  </section>
+
+  <!-- Resources -->
+  <section id="resources" class="content">
+    <h2>Resources</h2>
+    <p>What is phishing and how to avoid it?</p>
+    <br>
+    <div class="media-grid">
+      <div class="media">
+        <video controls width="100%">
+          <source src="videos/What is Phishing.mp4" type="video/mp4">
+          Your browser does not support video.
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Quiz -->
+  <section id="interactive" class="content">
+    <h2>Interactive Quiz</h2>
+    <p>Are you a secure online banking user?</p>
+    <a href="quiz.html" class="btn">Start Quiz</a>
+    <ul class="checklist">
+      <li>✅ Use only official apps.</li>
+      <li>✅ Keep devices updated.</li>
+      <li>✅ Report suspicious activity immediately.</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="content">
+    <h2>Contact & Support</h2>
+    <form class="contact-form">
+      <label>Name
+        <input type="text" name="name" required>
+      </label>
+      <label>Email
+        <input type="email" name="email" required>
+      </label>
+      <label>Message
+        <textarea name="message" rows="5" required></textarea>
+      </label>
+      <button type="submit" class="btn">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 BankSafe Online</p>
+  </footer>
+</body>
+</html>

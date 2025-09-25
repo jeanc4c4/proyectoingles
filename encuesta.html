@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz de Ciberseguridad Bancaria</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      color: #0b3d91;
+      text-align: center;
+    }
+    form {
+      max-width: 600px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    fieldset {
+      border: none;
+      margin-bottom: 20px;
+    }
+    legend {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    label {
+      display: block;
+      margin-bottom: 8px;
+    }
+    button {
+      background: #0b3d91;
+      color: #fff;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #084080;
+    }
+    #resultado {
+      margin-top: 20px;
+      text-align: center;
+      font-size: 1.2em;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Quiz de Ciberseguridad Bancaria</h1>
+
+<form id="quizForm">
+  <!-- Pregunta 1 -->
+  <fieldset>
+    <legend>1. ¿Qué es un ataque de phishing?</legend>
+    <label><input type="radio" name="q1" value="correcto"> Un correo falso que intenta robar tus credenciales bancarias.</label>
+    <label><input type="radio" name="q1" value="incorrecto"> Un virus que borra todos tus archivos.</label>
+    <label><input type="radio" name="q1" value="incorrecto"> Una actualización oficial del banco.</label>
+  </fieldset>
+
+  <!-- Pregunta 2 -->
+  <fieldset>
+    <legend>2. ¿Cuál es la mejor práctica al iniciar sesión en tu banca en línea?</legend>
+    <label><input type="radio" name="q2" value="correcto"> Verificar la URL y usar solo el sitio oficial.</label>
+    <label><input type="radio" name="q2" value="incorrecto"> Usar cualquier enlace que llegue por mensaje de texto.</label>
+    <label><input type="radio" name="q2" value="incorrecto"> Compartir la contraseña con un amigo de confianza.</label>
+  </fieldset>
+
+  <!-- Pregunta 3 -->
+  <fieldset>
+    <legend>3. ¿Qué es la autenticación en dos pasos (2FA)?</legend>
+    <label><input type="radio" name="q3" value="correcto"> Un código adicional enviado a tu teléfono u otro dispositivo.</label>
+    <label><input type="radio" name="q3" value="incorrecto"> Cambiar la contraseña cada dos días.</label>
+    <label><input type="radio" name="q3" value="incorrecto"> Tener dos cuentas bancarias distintas.</label>
+  </fieldset>
+
+  <!-- Pregunta 4 -->
+  <fieldset>
+    <legend>4. ¿Por qué no se recomienda usar Wi-Fi público para acceder a tu cuenta bancaria?</legend>
+    <label><input type="radio" name="q4" value="correcto"> Porque puede ser inseguro y permitir que otros intercepten tus datos.</label>
+    <label><input type="radio" name="q4" value="incorrecto"> Porque consume más batería.</label>
+    <label><input type="radio" name="q4" value="incorrecto"> Porque el banco lo prohíbe solo en horario nocturno.</label>
+  </fieldset>
+
+  <!-- Pregunta 5 -->
+  <fieldset>
+    <legend>5. Si recibes una llamada de alguien que dice ser de tu banco pidiéndote tu PIN, ¿qué debes hacer?</legend>
+    <label><input type="radio" name="q5" value="correcto"> Colgar y llamar al número oficial del banco.</label>
+    <label><input type="radio" name="q5" value="incorrecto"> Dar el PIN para evitar problemas.</label>
+    <label><input type="radio" name="q5" value="incorrecto"> Preguntar por su número de empleado.</label>
+  </fieldset>
+
+  <div style="text-align:center;">
+    <button type="submit">Enviar Respuestas</button>
+  </div>
+</form>
+
+<div id="resultado"></div>
+
+<script>
+document.getElementById('quizForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+
+  const total = 5;
+  let correctas = 0;
+
+  for (let i = 1; i <= total; i++) {
+    const respuesta = document.querySelector(`input[name="q${i}"]:checked`);
+    if (!respuesta) {
+      alert(`Por favor, responde la pregunta ${i}.`);
+      return;
+    }
+    if (respuesta.value === "correcto") {
+      correctas++;
+    }
+  }
+
+  const resultado = document.getElementById('resultado');
+  const porcentaje = (correctas / total) * 100;
+
+  if (porcentaje === 100) {
+    resultado.textContent = `¡Excelente! Obtuviste ${correctas} de ${total} (${porcentaje}%).`;
+  } else if (porcentaje >= 60) {
+    resultado.textContent = `Buen trabajo. Obtuviste ${correctas} de ${total} (${porcentaje}%).`;
+  } else {
+    resultado.textContent = `Necesitas mejorar. Obtuviste ${correctas} de ${total} (${porcentaje}%).`;
+  }
+});
+</script>
+
+</body>
+</html>
